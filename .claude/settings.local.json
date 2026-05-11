@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac -d . src/model/*.java src/dao/*.java src/ui/*.java)",
+      "Bash(cmd.exe /c \"where java javac 2>nul\")"
+    ]
+  }
+}
